@@ -571,6 +571,9 @@
     .hover\:bg-soft:hover {
       background-color: var(--soft);
     }
+    .hover\:text-accent:hover {
+      color: var(--accent);
+    }
     .hover\:text-bad:hover {
       color: var(--bad);
     }
