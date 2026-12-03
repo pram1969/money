@@ -238,9 +238,6 @@
   .mb-4 {
     margin-bottom: calc(var(--spacing) * 4);
   }
-  .ml-2 {
-    margin-left: calc(var(--spacing) * 2);
-  }
   .block {
     display: block;
   }
@@ -701,9 +698,6 @@
     opacity: 50%;
   }
   @media (width >= 40rem) {
-    .sm\:inline {
-      display: inline;
-    }
     .sm\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
